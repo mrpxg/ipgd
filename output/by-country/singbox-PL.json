@@ -5,20 +5,18 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🌐 其他地区 (Other) 01 - xiaohe",
-      "server": "104.21.71.249",
+      "tag": "🇵🇱 波兰 (Poland) 01 - xiaohe",
+      "server": "45.194.66.177",
       "server_port": 443,
-      "uuid": "419032d7-2247-49c9-85c8-cc454b7c11d6",
+      "uuid": "352a250d-080b-47b5-b7db-f9f8fa31c551",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "tiffany-capability-very-apartments.trycloudflare.com",
-        "insecure": true
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/vl-419032d7",
-        "headers": {
-          "Host": "tiffany-capability-very-apartments.trycloudflare.com"
+        "server_name": "31tawwo0.virtual-network.lol",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
         }
       }
     },
@@ -27,14 +25,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🌐 其他地区 (Other) 01 - xiaohe"
+        "🇵🇱 波兰 (Poland) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🌐 其他地区 (Other) 01 - xiaohe"
+        "🇵🇱 波兰 (Poland) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

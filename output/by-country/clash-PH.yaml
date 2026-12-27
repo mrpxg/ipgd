@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇭 菲律宾 (Philippines) 01 - xiaohe
-  server: 217.119.143.8
+  server: 217.119.143.17
   port: 11371
   udp: true
   type: vmess

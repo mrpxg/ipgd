@@ -6,7 +6,7 @@
     {
       "type": "vmess",
       "tag": "🇵🇭 菲律宾 (Philippines) 01 - xiaohe",
-      "server": "217.119.143.8",
+      "server": "217.119.143.17",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
